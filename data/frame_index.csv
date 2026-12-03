@@ -1,0 +1,11 @@
+id,frame,time,location,altitude,object,confidence,description
+1,image.png,12:01:00,Main Gate,20.0,bus,0.873,"Visual caption: a group of people walking around a bus. Detected objects: 1 bus(s), 4 person(s). Drone location: Main Gate. Time: 12:01:00. Altitude: 20."
+2,image.png,12:01:00,Main Gate,20.0,person,0.865,"Visual caption: a group of people walking around a bus. Detected objects: 1 bus(s), 4 person(s). Drone location: Main Gate. Time: 12:01:00. Altitude: 20."
+3,image.png,12:01:00,Main Gate,20.0,person,0.854,"Visual caption: a group of people walking around a bus. Detected objects: 1 bus(s), 4 person(s). Drone location: Main Gate. Time: 12:01:00. Altitude: 20."
+4,image.png,12:01:00,Main Gate,20.0,person,0.825,"Visual caption: a group of people walking around a bus. Detected objects: 1 bus(s), 4 person(s). Drone location: Main Gate. Time: 12:01:00. Altitude: 20."
+5,image.png,12:01:00,Main Gate,20.0,person,0.256,"Visual caption: a group of people walking around a bus. Detected objects: 1 bus(s), 4 person(s). Drone location: Main Gate. Time: 12:01:00. Altitude: 20."
+6,test_bus.jpg,12:01:00,Main Gate,20.0,bus,0.873,"Visual caption: a group of people walking around a bus. Detected objects: 1 bus(s), 4 person(s). Drone location: Main Gate. Time: 12:01:00. Altitude: 20."
+7,test_bus.jpg,12:01:00,Main Gate,20.0,person,0.866,"Visual caption: a group of people walking around a bus. Detected objects: 1 bus(s), 4 person(s). Drone location: Main Gate. Time: 12:01:00. Altitude: 20."
+8,test_bus.jpg,12:01:00,Main Gate,20.0,person,0.853,"Visual caption: a group of people walking around a bus. Detected objects: 1 bus(s), 4 person(s). Drone location: Main Gate. Time: 12:01:00. Altitude: 20."
+9,test_bus.jpg,12:01:00,Main Gate,20.0,person,0.825,"Visual caption: a group of people walking around a bus. Detected objects: 1 bus(s), 4 person(s). Drone location: Main Gate. Time: 12:01:00. Altitude: 20."
+10,test_bus.jpg,12:01:00,Main Gate,20.0,person,0.261,"Visual caption: a group of people walking around a bus. Detected objects: 1 bus(s), 4 person(s). Drone location: Main Gate. Time: 12:01:00. Altitude: 20."

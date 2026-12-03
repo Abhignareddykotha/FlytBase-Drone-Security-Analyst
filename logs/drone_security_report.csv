@@ -1,0 +1,11 @@
+frame,object,confidence,time,location,altitude,alert,priority
+image.png,bus,0.873,12:01:00,Main Gate,20,Vehicle detected - Monitor activity,Low
+image.png,person,0.865,12:01:00,Main Gate,20,Person detected - Security review required,High
+image.png,person,0.854,12:01:00,Main Gate,20,Person detected - Security review required,High
+image.png,person,0.825,12:01:00,Main Gate,20,Person detected - Security review required,High
+image.png,person,0.256,12:01:00,Main Gate,20,Possible person detection - Verify manually,Low
+test_bus.jpg,bus,0.873,12:01:00,Main Gate,20,Vehicle detected - Monitor activity,Low
+test_bus.jpg,person,0.866,12:01:00,Main Gate,20,Person detected - Security review required,High
+test_bus.jpg,person,0.853,12:01:00,Main Gate,20,Person detected - Security review required,High
+test_bus.jpg,person,0.825,12:01:00,Main Gate,20,Person detected - Security review required,High
+test_bus.jpg,person,0.261,12:01:00,Main Gate,20,Possible person detection - Verify manually,Low

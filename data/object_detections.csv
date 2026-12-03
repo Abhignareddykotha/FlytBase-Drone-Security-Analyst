@@ -1,0 +1,11 @@
+frame,object,confidence
+image.png,bus,0.873
+image.png,person,0.865
+image.png,person,0.854
+image.png,person,0.825
+image.png,person,0.256
+test_bus.jpg,bus,0.873
+test_bus.jpg,person,0.866
+test_bus.jpg,person,0.853
+test_bus.jpg,person,0.825
+test_bus.jpg,person,0.261

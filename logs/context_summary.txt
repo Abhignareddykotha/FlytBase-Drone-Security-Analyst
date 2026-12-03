@@ -1,0 +1,71 @@
+DRONE SECURITY ACTIVITY SUMMARY
+
+Total detections: 10
+Unique frames: 2
+
+
+Location: Main Gate
+person detected 8 time(s)
+bus detected 2 time(s)
+
+===== FRAME DETAILS =====
+
+Frame: image.png
+Object: bus
+Time: 12:01:00
+Location: Main Gate
+Description: Visual caption: a group of people walking around a bus. Detected objects: 1 bus(s), 4 person(s). Drone location: Main Gate. Time: 12:01:00. Altitude: 20.
+
+Frame: image.png
+Object: person
+Time: 12:01:00
+Location: Main Gate
+Description: Visual caption: a group of people walking around a bus. Detected objects: 1 bus(s), 4 person(s). Drone location: Main Gate. Time: 12:01:00. Altitude: 20.
+
+Frame: image.png
+Object: person
+Time: 12:01:00
+Location: Main Gate
+Description: Visual caption: a group of people walking around a bus. Detected objects: 1 bus(s), 4 person(s). Drone location: Main Gate. Time: 12:01:00. Altitude: 20.
+
+Frame: image.png
+Object: person
+Time: 12:01:00
+Location: Main Gate
+Description: Visual caption: a group of people walking around a bus. Detected objects: 1 bus(s), 4 person(s). Drone location: Main Gate. Time: 12:01:00. Altitude: 20.
+
+Frame: image.png
+Object: person
+Time: 12:01:00
+Location: Main Gate
+Description: Visual caption: a group of people walking around a bus. Detected objects: 1 bus(s), 4 person(s). Drone location: Main Gate. Time: 12:01:00. Altitude: 20.
+
+Frame: test_bus.jpg
+Object: bus
+Time: 12:01:00
+Location: Main Gate
+Description: Visual caption: a group of people walking around a bus. Detected objects: 1 bus(s), 4 person(s). Drone location: Main Gate. Time: 12:01:00. Altitude: 20.
+
+Frame: test_bus.jpg
+Object: person
+Time: 12:01:00
+Location: Main Gate
+Description: Visual caption: a group of people walking around a bus. Detected objects: 1 bus(s), 4 person(s). Drone location: Main Gate. Time: 12:01:00. Altitude: 20.
+
+Frame: test_bus.jpg
+Object: person
+Time: 12:01:00
+Location: Main Gate
+Description: Visual caption: a group of people walking around a bus. Detected objects: 1 bus(s), 4 person(s). Drone location: Main Gate. Time: 12:01:00. Altitude: 20.
+
+Frame: test_bus.jpg
+Object: person
+Time: 12:01:00
+Location: Main Gate
+Description: Visual caption: a group of people walking around a bus. Detected objects: 1 bus(s), 4 person(s). Drone location: Main Gate. Time: 12:01:00. Altitude: 20.
+
+Frame: test_bus.jpg
+Object: person
+Time: 12:01:00
+Location: Main Gate
+Description: Visual caption: a group of people walking around a bus. Detected objects: 1 bus(s), 4 person(s). Drone location: Main Gate. Time: 12:01:00. Altitude: 20.

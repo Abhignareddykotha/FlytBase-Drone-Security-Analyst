@@ -1,0 +1,11 @@
+id,frame,time,location,alert,priority
+1,image.png,12:01:00,Main Gate,Vehicle detected - Monitor activity,Low
+2,image.png,12:01:00,Main Gate,Person detected - Security review required,High
+3,image.png,12:01:00,Main Gate,Person detected - Security review required,High
+4,image.png,12:01:00,Main Gate,Person detected - Security review required,High
+5,image.png,12:01:00,Main Gate,Possible person detection - Verify manually,Low
+6,test_bus.jpg,12:01:00,Main Gate,Vehicle detected - Monitor activity,Low
+7,test_bus.jpg,12:01:00,Main Gate,Person detected - Security review required,High
+8,test_bus.jpg,12:01:00,Main Gate,Person detected - Security review required,High
+9,test_bus.jpg,12:01:00,Main Gate,Person detected - Security review required,High
+10,test_bus.jpg,12:01:00,Main Gate,Possible person detection - Verify manually,Low

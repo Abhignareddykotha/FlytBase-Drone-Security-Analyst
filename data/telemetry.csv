@@ -1,0 +1,9 @@
+frame,time,location,altitude
+frame_0.jpg,12:00:00,Main Gate,20
+frame_10.jpg,12:00:05,Main Gate,22
+frame_20.jpg,12:00:10,Parking Area,25
+frame_30.jpg,12:00:15,Parking Area,25
+frame_40.jpg,12:00:20,Garage,30
+frame_50.jpg,12:00:25,Garage,30
+test_bus.jpg,12:01:00,Main Gate,20
+image.png,12:01:00,Main Gate,20
