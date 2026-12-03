@@ -90,6 +90,10 @@ This is a prototype and does not currently provide live drone streaming or fully
 - Improve activity recognition and alert reasoning.
 - Expand testing with more diverse video scenarios.
 
+- ## Demo Video
+
+[View Project Demonstration on Google Drive](https://drive.google.com/drive/folders/1SuAiX4IVyudBep7HDdwPYOejk59_Zrw0?usp=sharing)
+
 ## Author
 
 Abhigna Reddy
